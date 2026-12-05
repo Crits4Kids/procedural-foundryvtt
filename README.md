@@ -52,9 +52,9 @@ full scope rationale behind this and other early v1 boundaries.
 
 1. Locate your Foundry VTT user data directory (check the Setup screen's
    Configuration tab if you're not sure where it is).
-2. Symlink or copy this repository into `<UserData>/Data/systems/procedural`:
+2. Symlink or copy this repository into `<UserData>/Data/systems/procedural-unofficial`:
    ```bash
-   ln -s /path/to/this/repo "<UserData>/Data/systems/procedural"
+   ln -s /path/to/this/repo "<UserData>/Data/systems/procedural-unofficial"
    ```
 3. Run `npm run build:packs` from the repo to compile the source data into
    the LevelDB packs `system.json` expects at `packs/` (this directory is

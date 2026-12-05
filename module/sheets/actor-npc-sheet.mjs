@@ -17,7 +17,7 @@ export default class ProceduralNpcActorSheet extends HandlebarsApplicationMixin(
   };
 
   static PARTS = {
-    form: { template: "systems/procedural/templates/actor/npc-sheet.hbs" }
+    form: { template: "systems/procedural-unofficial/templates/actor/npc-sheet.hbs" }
   };
 
   async _prepareContext(options) {

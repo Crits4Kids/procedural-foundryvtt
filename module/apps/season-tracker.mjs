@@ -96,7 +96,7 @@ export default class SeasonTrackerApplication extends HandlebarsApplicationMixin
   };
 
   static PARTS = {
-    form: { template: "systems/procedural/templates/apps/season-tracker.hbs", scrollable: [""] }
+    form: { template: "systems/procedural-unofficial/templates/apps/season-tracker.hbs", scrollable: [""] }
   };
 
   async _prepareContext(options) {

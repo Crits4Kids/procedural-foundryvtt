@@ -17,13 +17,13 @@ services:
       # The repo itself, mounted directly as the "procedural" system. A host
       # symlink doesn't work here since Docker Desktop bind mounts don't
       # expose paths outside what's explicitly mounted.
-      - .:/data/Data/systems/procedural:ro
+      - .:/data/Data/systems/procedural-unofficial:ro
       # LevelDB (the compendium pack format) writes a LOCK file and temp
       # files even when just opening a pack for reading, so packs/ can't be
       # part of the read-only mount above — it needs its own read-write one.
       # Run `npm run build:packs` on the host first; this directory is
       # gitignored and doesn't exist in a fresh clone.
-      - ./packs:/data/Data/systems/procedural/packs
+      - ./packs:/data/Data/systems/procedural-unofficial/packs
     environment:
       # Auth method 1: Foundry account credentials (doesn't work if 2FA is
       # enabled on your Foundry account). Leave these two set and comment out

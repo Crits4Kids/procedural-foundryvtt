@@ -42,7 +42,7 @@ export default class ProceduralActor extends Actor {
 
   async _postRollCard(skillKey, mode, situationalModifier, result) {
     const skillLabel = game.i18n.localize(`PROCEDURAL.Skill.${skillKey}`);
-    const content = await renderTemplate("systems/procedural/templates/chat/roll-card.hbs", {
+    const content = await renderTemplate("systems/procedural-unofficial/templates/chat/roll-card.hbs", {
       actorId: this.id,
       skillKey,
       skillLabel,
