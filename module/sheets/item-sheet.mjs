@@ -18,18 +18,18 @@ class ProceduralItemSheetBase extends HandlebarsApplicationMixin(ItemSheetV2) {
 
 export class ProceduralTropeItemSheet extends ProceduralItemSheetBase {
   static PARTS = {
-    form: { template: "systems/procedural/templates/item/trope-sheet.hbs" }
+    form: { template: "systems/procedural-unofficial/templates/item/trope-sheet.hbs" }
   };
 }
 
 export class ProceduralTalentItemSheet extends ProceduralItemSheetBase {
   static PARTS = {
-    form: { template: "systems/procedural/templates/item/talent-sheet.hbs" }
+    form: { template: "systems/procedural-unofficial/templates/item/talent-sheet.hbs" }
   };
 }
 
 export class ProceduralEquipmentItemSheet extends ProceduralItemSheetBase {
   static PARTS = {
-    form: { template: "systems/procedural/templates/item/equipment-sheet.hbs" }
+    form: { template: "systems/procedural-unofficial/templates/item/equipment-sheet.hbs" }
   };
 }

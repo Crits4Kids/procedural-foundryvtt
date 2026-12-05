@@ -1,14 +1,14 @@
 export const GENERATOR_DATA_PATHS = {
-  tropes: "systems/procedural/data/tropes.json",
-  secondTalents: "systems/procedural/data/second-talents.json",
-  qualities: "systems/procedural/data/qualities.json",
-  quirks: "systems/procedural/data/quirks.json",
-  bstories: "systems/procedural/data/bstories.json",
-  hq: "systems/procedural/data/hq.json",
-  agencyNames: "systems/procedural/data/agency-names.json",
-  deskItems: "systems/procedural/data/desk-items.json",
-  drama: "systems/procedural/data/drama.json",
-  directors: "systems/procedural/data/directors.json"
+  tropes: "systems/procedural-unofficial/data/tropes.json",
+  secondTalents: "systems/procedural-unofficial/data/second-talents.json",
+  qualities: "systems/procedural-unofficial/data/qualities.json",
+  quirks: "systems/procedural-unofficial/data/quirks.json",
+  bstories: "systems/procedural-unofficial/data/bstories.json",
+  hq: "systems/procedural-unofficial/data/hq.json",
+  agencyNames: "systems/procedural-unofficial/data/agency-names.json",
+  deskItems: "systems/procedural-unofficial/data/desk-items.json",
+  drama: "systems/procedural-unofficial/data/drama.json",
+  directors: "systems/procedural-unofficial/data/directors.json"
 };
 
 let cachedGeneratorData = null;

@@ -26,7 +26,7 @@ export default class ProceduralTropeActorSheet extends HandlebarsApplicationMixi
   };
 
   static PARTS = {
-    form: { template: "systems/procedural/templates/actor/trope-sheet.hbs", scrollable: [""] }
+    form: { template: "systems/procedural-unofficial/templates/actor/trope-sheet.hbs", scrollable: [""] }
   };
 
   async _prepareContext(options) {

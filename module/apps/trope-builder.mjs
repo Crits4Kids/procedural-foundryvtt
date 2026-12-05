@@ -61,16 +61,16 @@ export default class TropeBuilderApplication extends HandlebarsApplicationMixin(
 
   static PARTS = {
     form: {
-      template: "systems/procedural/templates/apps/trope-builder.hbs",
+      template: "systems/procedural-unofficial/templates/apps/trope-builder.hbs",
       templates: [
-        "systems/procedural/templates/apps/trope-builder-steps/name.hbs",
-        "systems/procedural/templates/apps/trope-builder-steps/trope.hbs",
-        "systems/procedural/templates/apps/trope-builder-steps/skills.hbs",
-        "systems/procedural/templates/apps/trope-builder-steps/roll-choose-create.hbs",
-        "systems/procedural/templates/apps/trope-builder-steps/second-talent.hbs",
-        "systems/procedural/templates/apps/trope-builder-steps/desk-item.hbs",
-        "systems/procedural/templates/apps/trope-builder-steps/agency-name.hbs",
-        "systems/procedural/templates/apps/trope-builder-steps/review.hbs"
+        "systems/procedural-unofficial/templates/apps/trope-builder-steps/name.hbs",
+        "systems/procedural-unofficial/templates/apps/trope-builder-steps/trope.hbs",
+        "systems/procedural-unofficial/templates/apps/trope-builder-steps/skills.hbs",
+        "systems/procedural-unofficial/templates/apps/trope-builder-steps/roll-choose-create.hbs",
+        "systems/procedural-unofficial/templates/apps/trope-builder-steps/second-talent.hbs",
+        "systems/procedural-unofficial/templates/apps/trope-builder-steps/desk-item.hbs",
+        "systems/procedural-unofficial/templates/apps/trope-builder-steps/agency-name.hbs",
+        "systems/procedural-unofficial/templates/apps/trope-builder-steps/review.hbs"
       ]
     }
   };

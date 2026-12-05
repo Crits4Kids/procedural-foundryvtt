@@ -25,12 +25,12 @@ Hooks.once("init", () => {
   CONFIG.Item.dataModels.trope = TropeItemData;
   CONFIG.Item.dataModels.talent = TalentItemData;
   CONFIG.Item.dataModels.equipment = EquipmentItemData;
-  game.settings.register("procedural", "caseTracker", {
+  game.settings.register("procedural-unofficial", "caseTracker", {
     scope: "world",
     config: false,
     type: CaseTrackerData
   });
-  game.settings.register("procedural", "seasonTracker", {
+  game.settings.register("procedural-unofficial", "seasonTracker", {
     scope: "world",
     config: false,
     type: SeasonTrackerData
@@ -41,21 +41,21 @@ Hooks.once("init", () => {
   registerChatListeners();
 
   Actors.unregisterSheet("core", ActorSheet);
-  Actors.registerSheet("procedural", ProceduralTropeActorSheet, {
+  Actors.registerSheet("procedural-unofficial", ProceduralTropeActorSheet, {
     types: ["trope"],
     makeDefault: true,
     label: "PROCEDURAL.SheetTrope"
   });
-  Actors.registerSheet("procedural", ProceduralNpcActorSheet, {
+  Actors.registerSheet("procedural-unofficial", ProceduralNpcActorSheet, {
     types: ["npc"],
     makeDefault: true,
     label: "PROCEDURAL.SheetNpc"
   });
 
   Items.unregisterSheet("core", ItemSheet);
-  Items.registerSheet("procedural", ProceduralTropeItemSheet, { types: ["trope"], makeDefault: true });
-  Items.registerSheet("procedural", ProceduralTalentItemSheet, { types: ["talent"], makeDefault: true });
-  Items.registerSheet("procedural", ProceduralEquipmentItemSheet, { types: ["equipment"], makeDefault: true });
+  Items.registerSheet("procedural-unofficial", ProceduralTropeItemSheet, { types: ["trope"], makeDefault: true });
+  Items.registerSheet("procedural-unofficial", ProceduralTalentItemSheet, { types: ["talent"], makeDefault: true });
+  Items.registerSheet("procedural-unofficial", ProceduralEquipmentItemSheet, { types: ["equipment"], makeDefault: true });
 });
 
 Hooks.on("renderActorDirectory", (app, element) => {

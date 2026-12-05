@@ -27,12 +27,12 @@ export default class NpcBuilderApplication extends HandlebarsApplicationMixin(Ap
 
   static PARTS = {
     form: {
-      template: "systems/procedural/templates/apps/npc-builder.hbs",
+      template: "systems/procedural-unofficial/templates/apps/npc-builder.hbs",
       templates: [
-        "systems/procedural/templates/apps/npc-builder-steps/personality.hbs",
-        "systems/procedural/templates/apps/trope-builder-steps/roll-choose-create.hbs",
-        "systems/procedural/templates/apps/npc-builder-steps/trope.hbs",
-        "systems/procedural/templates/apps/npc-builder-steps/review.hbs"
+        "systems/procedural-unofficial/templates/apps/npc-builder-steps/personality.hbs",
+        "systems/procedural-unofficial/templates/apps/trope-builder-steps/roll-choose-create.hbs",
+        "systems/procedural-unofficial/templates/apps/npc-builder-steps/trope.hbs",
+        "systems/procedural-unofficial/templates/apps/npc-builder-steps/review.hbs"
       ]
     }
   };
